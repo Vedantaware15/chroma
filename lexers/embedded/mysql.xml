@@ -105,14 +105,14 @@
       <rule words="true false null" suffix="\b">
         <token type="NameConstant"/>
       </rule>
-      <rule pattern="([a-z_]\w*)(\s*)(\()">
+      <rule pattern="([a-z_$\u0080-\uffff][\w$\u0080-\uffff]*)(\s*)(\()">
         <bygroups>
           <token type="NameFunction"/>
           <token type="TextWhitespace"/>
           <token type="Punctuation"/>
         </bygroups>
       </rule>
-      <rule pattern="[a-z_]\w*">
+      <rule pattern="[a-z_$\u0080-\uffff][\w$\u0080-\uffff]*">
         <token type="Name"/>
       </rule>
       <rule pattern="@[a-z0-9]*[._]*[a-z0-9]*">

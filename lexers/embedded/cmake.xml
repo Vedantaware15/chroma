@@ -69,7 +69,7 @@
       <rule pattern="(?s)&#34;(?:[^&#34;\\]|\\.)*&#34;">
         <token type="LiteralStringDouble"/>
       </rule>
-      <rule pattern="(?:\\[^\n]?|[^)$&#34;#\\ \t\n])+">
+      <rule pattern="(?:\\[^\n]?|[^()$&#34;#\\ \t\n])+">
         <token type="LiteralString"/>
       </rule>
       <rule pattern="\$">

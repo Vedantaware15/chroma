@@ -1,0 +1,5 @@
+if(NOT(${VERSION} EQUAL 2))
+  message(STATUS "old")
+endif()
+if((A OR B) AND NOT(C))
+endif()

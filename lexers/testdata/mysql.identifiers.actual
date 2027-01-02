@@ -1,0 +1,3 @@
+SELECT größe, 日期 AS 年 FROM αλφα WHERE a$b = 1;
+SELECT données(x), $total FROM t;
+DELIMITER $$

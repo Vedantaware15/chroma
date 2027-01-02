@@ -1,0 +1,8 @@
+val String.lastChar: Char get() = get(length - 1)
+val String?.size: Int get() = this?.length ?: 0
+val List<Int>.total: Int get() = sum()
+val <T> List<T>.penultimate: T get() = this[size - 2]
+private val <K : Any, V> Map<K, List<V>>.total: Int get() = values.sumOf { it.size }
+var `My Type`.`my name`: Int = 1
+val (first, second) = pair
+val plain = first.second
